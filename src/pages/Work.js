@@ -21,7 +21,7 @@ const works = [
   },
   {
     imgSrc: "/images/project-4.jpg",
-    title: "Wetter App",
+    title: "Event Homepage",
     tags: ["Web-design", "Development"],
     projectLink: "#",
   },
