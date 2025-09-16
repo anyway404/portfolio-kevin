@@ -1,4 +1,5 @@
 import Navbar from "./components/Navbar.js";
+import Hero from "./components/Hero.js";
 
 
 import Home from "./pages/Home";
@@ -9,13 +10,16 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-    <div className="bg-gray-100">
+    <div className="bg-zinc-900 text-white">
       {/* Navbar oben */}
       <Navbar />
+         <Hero />
+     
 
       {/* Sections */}
-      <section id="home">
+      <section id="home" >
         <Home />
+      
       </section>
 
       <section id="work">

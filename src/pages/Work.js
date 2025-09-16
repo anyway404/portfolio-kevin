@@ -2,37 +2,37 @@ import React from "react";
 
 const works = [
   {
-    imgSrc: "/images/project-1.jpg",
+    imgSrc: "/assets/img/renault.jpg",
     title: "Mietwagen-Tool",
     tags: ["API", "MVC", "Development"],
     projectLink: "#",
   },
   {
-    imgSrc: "/images/project-2.jpg",
+    imgSrc: "/assets/img/netflix.jpg",
     title: "Netflix-Klon",
     tags: ["API", "SPA"],
     projectLink: "#",
   },
   {
-    imgSrc: "/images/project-3.jpg",
+    imgSrc: "/assets/img/shop.jpg",
     title: "Ecommerce Shop",
     tags: ["eCommerce","Development", "API"],
     projectLink: "#",
   },
   {
-    imgSrc: "/images/project-4.jpg",
+    imgSrc: "/assets/img/tribute-night.png",
     title: "Event Homepage",
     tags: ["Web-design", "Development"],
     projectLink: "#",
   },
   {
-    imgSrc: "/images/project-5.jpg",
+    imgSrc: "/assets/img/tic-tac-toe.jpg",
     title: "Tic Tac Toe",
     tags: ["eCommerce", "Development"],
     projectLink: "#",
   },
   {
-    imgSrc: "/images/project-6.jpg",
+    imgSrc: "/assets/img/usLuzern.jpg",
     title: "usLuzern Shop",
     tags: ["eCommerce","Web-design", "Development"],
     projectLink: "#",
@@ -47,7 +47,7 @@ export default function Work() {
         {works.map((project, idx) => (
           <div
             key={idx}
-            className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow"
+            className="bg-zinc-700 rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow"
           >
             <img
               src={project.imgSrc}
@@ -55,12 +55,12 @@ export default function Work() {
               className="w-full h-48 object-cover"
             />
             <div className="p-4">
-              <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+              <h3 className="text-xl text-white font-semibold mb-2">{project.title}</h3>
               <div className="flex flex-wrap gap-2 mb-4">
                 {project.tags.map((tag, i) => (
                   <span
                     key={i}
-                    className="bg-gray-200 text-gray-800 px-2 py-1 rounded text-sm"
+                    className="bg-zinc-800 text-white px-2 py-1 rounded text-sm"
                   >
                     {tag}
                   </span>
@@ -71,7 +71,7 @@ export default function Work() {
                   href={project.projectLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-blue-600 hover:underline"
+                  className="text-blue-300 hover:underline"
                 >
                   View Project
                 </a>
