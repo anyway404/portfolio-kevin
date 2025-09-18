@@ -4,9 +4,9 @@ import About from "./components/About.js";
 import Skill from "./components/Skill.js";
 
 
-import Home from "./pages/Home";
+/*  import Home from "./pages/Home";*/
 import Work from "./pages/Work";
-import Reviews from "./pages/Reviews";
+/* import Reviews from "./pages/Reviews";*/
 import Contact from "./pages/Contact";
 
 
