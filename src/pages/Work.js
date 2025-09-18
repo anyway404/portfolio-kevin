@@ -5,7 +5,7 @@ const works = [
     imgSrc: "/assets/img/renault.jpg",
     title: "Mietwagen-Tool",
     tags: ["API", "MVC", "Development"],
-    projectLink: "#",
+    projectLink: "https://keha-projekt.onrender.com",
   },
   {
     imgSrc: "/assets/img/netflix.jpg",
@@ -23,7 +23,7 @@ const works = [
     imgSrc: "/assets/img/tribute-night.png",
     title: "Event Homepage",
     tags: ["Web-design", "Development"],
-    projectLink: "#",
+    projectLink: "https://tribute-night.onrender.com/",
   },
   {
     imgSrc: "/assets/img/tic-tac-toe.jpg",
@@ -71,7 +71,7 @@ export default function Work() {
                   href={project.projectLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-blue-300 hover:underline"
+                  className="text-sky-400 hover:underline"
                 >
                   View Project
                 </a>

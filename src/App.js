@@ -22,7 +22,7 @@ function App() {
 
       {/* Sections */}
       <section id="home" >
-        <Home />
+       {/* <Home />*/}
       
       </section>
 
@@ -31,7 +31,7 @@ function App() {
       </section>
 
       <section id="reviews">
-        <Reviews />
+      {/* <Reviews />*/}
       </section>
 
       <section id="contact">
