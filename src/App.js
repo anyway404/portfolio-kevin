@@ -1,5 +1,7 @@
 import Navbar from "./components/Navbar.js";
 import Hero from "./components/Hero.js";
+import About from "./components/About.js";
+import Skill from "./components/Skill.js";
 
 
 import Home from "./pages/Home";
@@ -13,7 +15,9 @@ function App() {
     <div className="bg-zinc-900 text-white">
       {/* Navbar oben */}
       <Navbar />
-         <Hero />
+      <Hero />
+      <About />
+      <Skill />
      
 
       {/* Sections */}
