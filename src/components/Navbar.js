@@ -3,7 +3,7 @@ import React, { useState } from "react";
 const navItems = [
   { label: "Home", link: "#home" },
   { label: "Work", link: "#work" },
-  { label: "Reviews", link: "#reviews" },
+  { label: "Kontakt", link: "#reviews" },
   { label: "Contact", link: "#contact", mobileOnly: true },
 ];
 
